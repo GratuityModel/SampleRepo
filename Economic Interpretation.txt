@@ -1,0 +1,165 @@
+VOLATILITY SPILLOVER ANALYSIS – TRAVEL & LOGISTICS SECTOR
+US – INDIA – EU_UK
+COVID PERIOD STUDY
+
+TOTAL SPILLOVER INDEX
+
+The Total Spillover Index equals:
+
+30.63% 
+
+total_spillover
+
+Interpretation:
+This means that approximately 30.63% of forecast error variance in volatility across the three regions is explained by cross-country shocks rather than domestic shocks.
+In other words, roughly one-third of volatility is transmitted internationally.
+This level indicates moderate-to-high financial interconnectedness within the global travel and logistics sector.
+
+SPILLOVER ACROSS PERIODS
+
+From the subsample bar chart:
+Pre-COVID ≈ 23%
+COVID Crisis ≈ 29%
+Vaccine Period ≈ 15%
+Post-COVID ≈ 15%
+
+Interpretation:
+Pre-COVID:
+Spillovers were already present (≈23%), indicating pre-existing financial integration between the regions.
+
+COVID Crisis:
+Spillovers increased significantly to nearly 29%.
+This confirms strong contagion during the pandemic shock.
+Markets moved more synchronously due to global uncertainty.
+
+Vaccine Period:
+Spillover dropped sharply to around 15%.
+This suggests reduced systemic fear and normalization of financial linkages.
+
+Post-COVID:
+Spillover remained low (~15%), confirming structural stabilization and reduced cross-border contagion.
+
+Conclusion:
+COVID created a temporary intensification of volatility transmission.
+Once uncertainty reduced, contagion effects weakened considerably.
+
+CONDITIONAL VOLATILITY (GJR-GARCH)
+The conditional volatility plot shows:
+
+• Massive synchronized spike in March 2020
+• Gradual normalization during late 2020
+• Smaller secondary spikes (Omicron, geopolitical tensions)
+• Stabilized volatility after 2023
+
+Key Insight:
+The initial COVID shock was systemic and globally synchronized.
+Later shocks were regional and less persistent.
+
+GJR-GARCH RESULTS
+
+US Model 
+GJR_US_summary
+gamma (asymmetry) = 0.1189 (p < 0.001)
+beta (persistence) = 0.9138 (highly significant)
+
+Interpretation:
+US volatility reacts significantly more to negative shocks.
+Strong leverage effect exists.
+High beta indicates strong volatility persistence.
+
+EU_UK Model 
+GJR_EU_UK_summary
+gamma = 0.0815 (p < 0.001)
+beta = 0.9444 (very high)
+
+Interpretation:
+EU_UK also exhibits significant asymmetric volatility.
+Volatility persistence is even stronger than US.
+Indicates prolonged crisis effects.
+
+INDIA Model 
+GJR_INDIA_summary
+gamma = 0.0514 (not statistically significant)
+beta = 0.8343 (significant)
+
+Interpretation:
+India shows weaker asymmetry.
+Volatility persistence is lower than US/EU.
+Suggests partial insulation from extreme negative shock amplification.
+
+Overall Conclusion on Asymmetry:
+
+• US and EU_UK show strong leverage effects.
+• India shows weaker asymmetry.
+• Negative news impacts developed markets more intensely.
+
+VAR MODEL RESULTS 
+VAR_summary
+Key Findings:
+
+US Equation:
+Lagged US volatility strongly significant (p < 0.001).
+Limited influence from India.
+Moderate influence from EU_UK at some lags.
+
+INDIA Equation:
+Highly persistent domestic volatility.
+US lag effects marginally significant.
+Limited EU_UK influence.
+
+EU_UK Equation:
+Strong influence from US at multiple lags (p < 0.01).
+Some influence from India at certain lags.
+
+Residual Correlation Matrix:
+US – EU_UK correlation = 0.639
+US – INDIA correlation = 0.122
+INDIA – EU_UK correlation = 0.249
+
+Interpretation:
+
+• Strongest linkage exists between US and EU_UK.
+• India is less tightly integrated.
+• Contagion channel primarily flows US ↔ EU_UK.
+
+SPILLOVER MATRIX INTERPRETATION
+From the heatmap:
+
+• Diagonal elements are high → domestic shocks dominate.
+• US strongly transmits to EU_UK.
+• EU_UK transmits back to US.
+• India contributes less to global spillover.
+
+Structural Insight:
+The system is dominated by a US–EU core,
+with India acting more as a peripheral participant.
+
+ECONOMIC INTERPRETATION
+
+During COVID:
+
+• Global travel restrictions affected developed markets immediately.
+• Financial panic increased synchronized volatility.
+• Supply chain disruption linked US and EU heavily.
+
+Post-Vaccine:
+
+• Market uncertainty reduced.
+• Cross-country contagion weakened.
+• Volatility returned to country-specific drivers.
+
+Post-COVID:
+
+• Structural normalization observed.
+• Interdependence reduced relative to crisis peak.
+• Markets partially decoupled.
+
+FINAL CONCLUSIONS
+
+COVID significantly increased volatility spillovers.
+Spillover peaked during early pandemic period.
+US and EU_UK exhibit strong bilateral contagion.
+India shows lower asymmetry and weaker spillover role.
+Developed markets amplify negative shocks more strongly.
+Volatility persistence remains high even post-crisis.
+Spillover intensity is regime-dependent.
